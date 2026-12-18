@@ -1,0 +1,24 @@
+{
+  "name": "TIVO SHOP — MLBB & PUBG Top-Up & Escrow",
+  "short_name": "TIVO SHOP",
+  "description": "Official MLBB & PUBG Mobile Top-Up and Verified Game Account Escrow Marketplace",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080C",
+  "theme_color": "#07080C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/tivo-crown-shield.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/tivo-crown-shield.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
